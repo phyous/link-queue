@@ -1,0 +1,9 @@
+# your reading list and Google credentials stay local
+/data/links.json
+/data/links.json.tmp
+google_token.json
+*token*.json
+.env
+
+.DS_Store
+*.log

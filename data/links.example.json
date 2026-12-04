@@ -1,0 +1,44 @@
+{
+  "links": [
+    {
+      "id": "a1b2c3d4e5",
+      "url": "https://example.com/essays/slow-software",
+      "subject": "read later",
+      "sent_at": "2026-01-12T18:04:00Z",
+      "msg_id": "example-msg-0001",
+      "note": "",
+      "status": "unread",
+      "added_at": "2026-01-12T18:10:02Z",
+      "host": "example.com",
+      "kind": "page",
+      "title": "Slow Software",
+      "summary": "A made-up article used as sample data. Why tools that take their time can be the ones people keep.",
+      "site": "Example Essays",
+      "enriched_at": "2026-01-12T18:10:03Z"
+    },
+    {
+      "id": "0f9e8d7c6b",
+      "url": "https://x.com/example_handle/status/1000000000000000001",
+      "subject": "https://x.com/example_handle/status/1000000000000000001",
+      "sent_at": "2026-01-11T09:30:00Z",
+      "msg_id": "example-msg-0002",
+      "note": "Sample note: the thread is worth reading to the end.",
+      "status": "read",
+      "added_at": "2026-01-11T09:40:01Z",
+      "read_at": "2026-01-11T21:15:44Z",
+      "host": "x.com",
+      "kind": "x",
+      "author": "Example Author",
+      "handle": "example_handle",
+      "posted_at": "Sun Jan 11 08:55:00 +0000 2026",
+      "text": "A made-up post used as sample data. Ship the small version first, then find out what people do with it.",
+      "likes": 1280,
+      "title": "A made-up post used as sample data. Ship the small version first, then find out what people do with it.",
+      "outlinks": ["https://example.org/notes/small-versions"],
+      "enriched_at": "2026-01-11T09:40:02Z"
+    }
+  ],
+  "meta": {
+    "last_sweep": { "at": "2026-01-12T18:10:03Z", "added": 1, "checked": 1 }
+  }
+}

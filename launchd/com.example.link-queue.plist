@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  LaunchAgent template. Replace every /path/to/link-queue with the absolute path of
+  this checkout (launchd does not expand ~ or variables), fix the deno path if yours
+  differs (`which deno`), then:
+
+    cp launchd/com.example.link-queue.plist ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.example.link-queue.plist
+-->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.example.link-queue</string>
+  <key>ProgramArguments</key><array>
+    <string>/opt/homebrew/bin/deno</string><string>run</string><string>--unstable-cron</string>
+    <string>--allow-net</string><string>--allow-env=PORT,SWEEP_QUERY,GOOGLE_TOKEN_FILE</string>
+    <string>--allow-read=/path/to/link-queue</string>
+    <string>--allow-write=/path/to/link-queue/data</string>
+    <string>/path/to/link-queue/main.ts</string>
+  </array>
+  <key>EnvironmentVariables</key><dict>
+    <key>GOOGLE_TOKEN_FILE</key><string>/path/to/link-queue/google_token.json</string>
+  </dict>
+  <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/tmp/link-queue.log</string>
+  <key>StandardErrorPath</key><string>/tmp/link-queue.log</string>
+</dict></plist>
